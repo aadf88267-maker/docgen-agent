@@ -3,6 +3,2393 @@
   "pinned": true,
   "days": [
     {
+      "date": "2026-12-15",
+      "mode": "watch",
+      "started_at": "2026-12-15T23:37:29.038391+00:00",
+      "finished_at": "2026-12-15T23:40:53.934361+00:00",
+      "searches": 60,
+      "updates": [
+        {
+          "app": "ChatGPT Work",
+          "change": "Free tier: available (true -> false)"
+        },
+        {
+          "app": "ChatGPT Work",
+          "change": "New feature: Automatic or manual reasoning level adjustment"
+        },
+        {
+          "app": "ChatGPT Work",
+          "change": "Support channels: Removed email"
+        },
+        {
+          "app": "Claude Cowork",
+          "change": "New feature: Cloud execution for tasks"
+        },
+        {
+          "app": "Claude Cowork",
+          "change": "New feature: Connected folder access"
+        },
+        {
+          "app": "Claude Cowork",
+          "change": "New feature: Slack connector"
+        },
+        {
+          "app": "Gamma",
+          "change": "Free tier: 150 Recurring -> 400 credits at signup (one-time, no monthly refill)"
+        },
+        {
+          "app": "Gamma",
+          "change": "Paid pricing: Cheapest plan $12 / month -> $9 USD / month (billed annually at $108) or $12 USD / month billed monthly"
+        },
+        {
+          "app": "Gamma",
+          "change": "Category: AI Presentation Platform -> AI Presentation & Document Generator"
+        },
+        {
+          "app": "Notion AI",
+          "change": "Free tier: available true -> false"
+        },
+        {
+          "app": "Notion AI",
+          "change": "New feature: Bring your own AI (BYOK / ChatGPT integration)"
+        },
+        {
+          "app": "Notion AI",
+          "change": "Removed feature: AI image generation"
+        },
+        {
+          "app": "Canva Magic Write",
+          "change": "Free tier: Limited AI allowance -> Limited AI allowance to try Canva's AI tools on the free plan"
+        },
+        {
+          "app": "Canva Magic Write",
+          "change": "Paid pricing: Canva Pro at $12 a month ($144 a year) or $15 a month for one person -> $144 a year for one person (Canva Pro)"
+        },
+        {
+          "app": "Canva Magic Write",
+          "change": "Output formats: Text, Social media captions, Ad headlines, Presentation talking points -> Text"
+        },
+        {
+          "app": "Adobe Acrobat AI",
+          "change": "Free tier: Available -> Not available"
+        },
+        {
+          "app": "Adobe Acrobat AI",
+          "change": "Paid pricing notes: Updated plan options and pricing details"
+        },
+        {
+          "app": "Adobe Acrobat AI",
+          "change": "New output format: Spreadsheets"
+        },
+        {
+          "app": "Microsoft 365 Copilot",
+          "change": "Free tier: available true -> false"
+        },
+        {
+          "app": "Microsoft 365 Copilot",
+          "change": "Paid pricing: cheapest_plan updated to USD $21/user/month"
+        },
+        {
+          "app": "Microsoft 365 Copilot",
+          "change": "Removed feature: Code and Autopilot experiences"
+        },
+        {
+          "app": "Jotform Document Generator",
+          "change": "Category: Document Generation & Workflow Automation -> Document Automation & E-Signature"
+        },
+        {
+          "app": "Jotform Document Generator",
+          "change": "Support channels: help_center, email -> help_center"
+        },
+        {
+          "app": "Slaide",
+          "change": "Free tier: Available -> Not available"
+        },
+        {
+          "app": "Slaide",
+          "change": "Paid pricing: Removed details"
+        },
+        {
+          "app": "Slaide",
+          "change": "Key features: Removed all listed features"
+        },
+        {
+          "app": "Liner Write",
+          "change": "Free tier: available (with limits) -> unavailable"
+        },
+        {
+          "app": "Liner Write",
+          "change": "Pro plan: $14.99/month -> unavailable"
+        },
+        {
+          "app": "Liner Write",
+          "change": "Removed: All key features, output formats, and support channels listed"
+        },
+        {
+          "app": "Skywork",
+          "change": "Category: AI Agent / Productivity / Autonomous Cloud Workforce -> AI Agent / Team Collaboration"
+        },
+        {
+          "app": "Skywork",
+          "change": "Free tier: Available with daily login bonus -> Removed"
+        },
+        {
+          "app": "Skywork",
+          "change": "Paid pricing: Basic AI+ note ($15,000 monthly credits) -> In-app subscription and credit purchase"
+        },
+        {
+          "app": "Type",
+          "change": "Website: https://type.ai -> https://type.com"
+        },
+        {
+          "app": "Type",
+          "change": "Free tier: Available -> Not available"
+        },
+        {
+          "app": "Type",
+          "change": "New feature: AI agents and managed agents"
+        },
+        {
+          "app": "Sembly",
+          "change": "Free tier: available false -> true"
+        },
+        {
+          "app": "Sembly",
+          "change": "Cheapest plan: $10 per month -> $14 / month"
+        },
+        {
+          "app": "Sembly",
+          "change": "New output format: One-pagers"
+        },
+        {
+          "app": "QwenWork",
+          "change": "Free tier: 500 signup bonus / 200 daily credits -> 300 new-user / 100 monthly credits"
+        },
+        {
+          "app": "QwenWork",
+          "change": "Paid pricing: Cheapest plan is $20/month -> \u00a528/month (Personal Basic)"
+        },
+        {
+          "app": "QwenWork",
+          "change": "New feature: Data Space for managing files, documents, and AI tables"
+        },
+        {
+          "app": "Watto AI",
+          "change": "Vendor: Tensai Technologies, Inc. -> Salesforce"
+        },
+        {
+          "app": "Watto AI",
+          "change": "New features: Custom Integrations, User Role Management, SAML, SSO, White Glove Onboarding Service, Dedicated Engineering Support"
+        },
+        {
+          "app": "Watto AI",
+          "change": "Output formats: Added PRDs, standardized capitalization"
+        },
+        {
+          "app": "Capitol AI",
+          "change": "New feature: Model independence"
+        },
+        {
+          "app": "Capitol AI",
+          "change": "New feature: Secure deployment and auditable artifacts"
+        },
+        {
+          "app": "Capitol AI",
+          "change": "Paid pricing: Custom enterprise quote -> Contact sales for pricing"
+        },
+        {
+          "app": "Cobl.ai",
+          "change": "Free tier: Unlimited month trial -> 15 days"
+        },
+        {
+          "app": "Cobl.ai",
+          "change": "Paid plan: None -> \u20ac49/month billed annually"
+        },
+        {
+          "app": "Cobl.ai",
+          "change": "New feature: Deal context and tracking from emails, calls, and CRM data"
+        },
+        {
+          "app": "Google Gemini Docs",
+          "change": "Website: https://workspace.google.com -> https://workspace.google.com/products/docs/ai/"
+        },
+        {
+          "app": "Google Gemini Docs",
+          "change": "Free tier: available true -> false"
+        },
+        {
+          "app": "Google Gemini Docs",
+          "change": "Paid pricing: $4.99 a month (Google AI Plus) or $14.99/month (Google Workspace Business Standard) -> Google AI Ultra and Pro subscribers / Google Workspace plan (Business Standard or higher)"
+        },
+        {
+          "app": "AI Doc Maker",
+          "change": "Category: AI Document Generator -> Productivity"
+        },
+        {
+          "app": "AI Doc Maker",
+          "change": "Paid pricing: Cheapest plan specified as Standard"
+        },
+        {
+          "app": "AI Doc Maker",
+          "change": "Support: Added help center channel"
+        },
+        {
+          "app": "PandaDoc",
+          "change": "Free tier: available (Create 5 documents per month)"
+        },
+        {
+          "app": "PandaDoc",
+          "change": "Cheapest paid plan: $19 USD per seat per month (billed annually)"
+        },
+        {
+          "app": "PandaDoc",
+          "change": "Support: added email, chat"
+        }
+      ],
+      "new_competitors": [
+        {
+          "name": "CaseFox AI Document Generation",
+          "url": null,
+          "category": "Legal Document Automation",
+          "one_liner": "AI-powered tool for law firms and solo practitioners to draft standard legal documents and agreements in minutes.",
+          "evidence": "Announced launch of AI Document Generation feature in December 2026."
+        },
+        {
+          "name": "FDM AI Studio",
+          "url": null,
+          "category": "Browser-Native Business Documents",
+          "one_liner": "Offline-ready workspace combining AI writing, a live Markdown editor, and multi-language translation.",
+          "evidence": "Launched in December 2026 by Free Document Maker."
+        },
+        {
+          "name": "FlipHTML5 AI Pamphlet Generator",
+          "url": null,
+          "category": "AI Pamphlet & Content Generation",
+          "one_liner": "Generates and designs digital pamphlets with editable outlines from short descriptions or uploaded files.",
+          "evidence": "Introduced in December 2026."
+        },
+        {
+          "name": "TK by Medium",
+          "url": null,
+          "category": "AI Writing Assistant",
+          "one_liner": "New app bringing AI assistance directly into the publishing and writing process via inline commands.",
+          "evidence": "Launched in November 2026 by Medium."
+        },
+        {
+          "name": "KudoNovel Autopilot",
+          "url": null,
+          "category": "AI Novel Writing",
+          "one_liner": "An AI mode that writes story plots and full prose beat after beat automatically as you read.",
+          "evidence": "Launched in November 2026."
+        },
+        {
+          "name": "Phrasly Neo",
+          "url": null,
+          "category": "AI Chat & Document Assistant",
+          "one_liner": "An everyday AI chatbot featuring built-in AI detection, humanization, research, and file reading.",
+          "evidence": "Released in December 2026."
+        },
+        {
+          "name": "Dockito",
+          "url": "https://www.hunted.space/product/dockito",
+          "category": "Product & Technical Documentation",
+          "one_liner": "Unified workspace for product documentation, Markdown, sheets, slides, and database designs accessible by humans and AI.",
+          "evidence": "Featured on Product Hunt in December 2026."
+        },
+        {
+          "name": "AWS Quick (Quick Docs, Sheets & Slides)",
+          "url": null,
+          "category": "AI-Native Office Productivity",
+          "one_liner": "Amazon's AI-native alternative to Microsoft Office where humans and AI agents co-edit files.",
+          "evidence": "Announced by AWS in late November 2026 with previews starting December 2026."
+        },
+        {
+          "name": "WZRD",
+          "url": null,
+          "category": "Interactive Documents & Sheets",
+          "one_liner": "AI-native documents, slides, forms, and sheets that talk back and remain conversational.",
+          "evidence": "Launched around late 2026."
+        },
+        {
+          "name": "Mango AI PPT to Video",
+          "url": null,
+          "category": "Presentation to Video Generation",
+          "one_liner": "Turns PowerPoint presentations into narrated videos with AI voices and optional on-screen presenters.",
+          "evidence": "Released in December 2026."
+        },
+        {
+          "name": "AI Contract Generator",
+          "url": null,
+          "category": "AI Legal Contracting",
+          "one_liner": "Purpose-built AI tool to generate freelance, NDA, and service contracts instantly.",
+          "evidence": "Highlighted as a 2026 release across legal tech review hubs."
+        },
+        {
+          "name": "Invofox",
+          "url": null,
+          "category": "Document Processing & Extraction API",
+          "one_liner": "Self-serve API to turn virtually any business document, PDF, or image into structured, validated JSON.",
+          "evidence": "Launched self-serve API via Y Combinator."
+        },
+        {
+          "name": "Hanji",
+          "url": null,
+          "category": "Document Parser API",
+          "one_liner": "Converts scanned, faxed, and handwritten documents into structured data with high accuracy.",
+          "evidence": "Launched via Y Combinator."
+        },
+        {
+          "name": "Parsewise",
+          "url": null,
+          "category": "Multi-Document Processing API",
+          "one_liner": "API for agentic multi-document processing providing cross-document entity linking and contradiction detection.",
+          "evidence": "Launched via Y Combinator."
+        },
+        {
+          "name": "Model ML",
+          "url": null,
+          "category": "Financial & Business Modeling AI",
+          "one_liner": "AI agents working inside Microsoft 365 apps to produce financial models, presentations, and documents.",
+          "evidence": "Backed by Microsoft M12 fund in December 2026 following a $250 million round."
+        },
+        {
+          "name": "InDocs",
+          "url": null,
+          "category": "Contract Intelligence",
+          "one_liner": "Transforms unstructured legal documents and contracts into structured, actionable data for corporate teams.",
+          "evidence": "Raised crowdfunding in December 2026; founded in 2024."
+        },
+        {
+          "name": "ReportMaker AI",
+          "url": null,
+          "category": "AI Business Reporting",
+          "one_liner": "Tool to create professional business reports using AI in minutes.",
+          "evidence": "Launched in July 2026."
+        },
+        {
+          "name": "InvoiceCloud AI Report Generator",
+          "url": null,
+          "category": "B2B Reporting Automation",
+          "one_liner": "Allows utility, government, and insurance billers to create custom reports using natural language prompts.",
+          "evidence": "Announced in mid-2025."
+        },
+        {
+          "name": "MRNote",
+          "url": null,
+          "category": "AI Workspace & Office Canvas",
+          "one_liner": "Workspace merging Notion notes, Miro canvases, and real Word, Excel, PowerPoint, and PDF editing.",
+          "evidence": "Noted as an active open-source release in December 2026."
+        }
+      ],
+      "apps_checked": [
+        {
+          "app_name": "ChatGPT Work",
+          "vendor": "OpenAI",
+          "website": "https://openai.com",
+          "category": "AI Productivity & Agentic Tools",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": "Available for Plus, Pro, Business, and Enterprise users."
+          },
+          "key_features": [
+            "Agentic capabilities integrated into regular chat",
+            "Build sites and create slides",
+            "Take action across apps and files on the web",
+            "Automatic or manual reasoning level adjustment",
+            "Multi-step task execution"
+          ],
+          "output_formats": [
+            "Web sites",
+            "Slides/Presentations",
+            "Files"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": "Supported via OpenAI Help Center and documentation."
+          },
+          "quality_notes": "Pricing page text was unavailable; details are inferred from OpenAI help center and news snippets regarding the integration of ChatGPT Work into the main ChatGPT experience for Plus, Pro, Business, and Enterprise subscribers.",
+          "confidence": 0.85,
+          "_extracted_by": "gemini",
+          "source_url": "https://openai.com/chatgpt/pricing/"
+        },
+        {
+          "app_name": "Claude Cowork",
+          "vendor": "Anthropic",
+          "website": "https://claude.com",
+          "category": "AI Assistant / Productivity",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": "Available on paid plans (Pro, Max, Ultra, Team, and Enterprise)"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$17/month (Pro plan with annual subscription, or $20 if billed monthly)",
+            "notes": "Plans include Pro ($17-$20/mo), Max, Ultra ($200/mo), Team, and Enterprise. Claude Cowork consumes limits faster than Chat."
+          },
+          "key_features": [
+            "Merged chat and Cowork experience",
+            "Claude Docs and Claude Slides",
+            "Claude Design integration",
+            "Cloud execution for tasks",
+            "Connected folder access",
+            "Slack connector"
+          ],
+          "output_formats": [
+            "PowerPoint",
+            "PDF",
+            "Finished files",
+            "Reports",
+            "Spreadsheets",
+            "Presentations"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": "Accessible via the Claude Help Center."
+          },
+          "quality_notes": "Claude Cowork and chat have merged into a single experience, enabling users to hand off more complex tasks like research, reports, spreadsheets, and presentations directly within the standard Claude interface.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.anthropic.com/pricing"
+        },
+        {
+          "app_name": "Gamma",
+          "vendor": null,
+          "website": "https://gamma.app",
+          "category": "AI Presentation & Document Generator",
+          "free_tier": {
+            "available": true,
+            "credits": "400 credits at signup (one-time, no monthly refill)",
+            "limits": "Up to 10 slides per prompt"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$9 USD / month (billed annually at $108) or $12 USD / month billed monthly",
+            "notes": "Paid plans include Plus ($9/mo annual), Pro ($18/mo annual), and Ultra ($90/mo annual)."
+          },
+          "key_features": [
+            "Simple presentations, docs, websites, social, and images",
+            "Import from PDF & PPTX",
+            "Advanced AI image models",
+            "Custom branding",
+            "Detailed analytics & advanced sharing"
+          ],
+          "output_formats": [
+            "PDF",
+            "PPTX",
+            "PNG",
+            "Google Slides"
+          ],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": null,
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://gamma.app/pricing"
+        },
+        {
+          "app_name": "Notion AI",
+          "vendor": "Notion",
+          "website": "https://www.notion.com",
+          "category": "AI Assistant & Workspace",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$10 per seat / month (Plus)",
+            "notes": "Business plan is $20 per seat/month and Enterprise is custom pricing. Business and Enterprise include AI credits (1,500 Standard and 500 Select credits per member monthly)."
+          },
+          "key_features": [
+            "Notion Agent",
+            "Custom Agents",
+            "Notion Notetaker",
+            "Smarter model router (Auto)",
+            "Bring your own AI (BYOK / ChatGPT integration)",
+            "Notion MCP support"
+          ],
+          "output_formats": [
+            "text",
+            "summaries",
+            "transcripts"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Offers multi-tier credit systems (Standard and Select credits) for Business and Enterprise tiers, along with long-running agent tasks and automated call transcription.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.notion.com/pricing"
+        },
+        {
+          "app_name": "Canva Magic Write",
+          "vendor": "Canva",
+          "website": "https://www.canva.com",
+          "category": "AI Copywriting",
+          "free_tier": {
+            "available": true,
+            "credits": null,
+            "limits": "Limited AI allowance to try Canva's AI tools on the free plan"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$144 a year for one person (Canva Pro)",
+            "notes": "Pro is $144/year for one person; Business is $250/year per person (billed yearly or monthly options available)."
+          },
+          "key_features": [
+            "In-context drafting inside docs, presentations, and social designs",
+            "Rewording and summarising text",
+            "Brand voice settings integration from Brand Kit",
+            "Accessible across all designs by typing '/'",
+            "Abundant use under fair-use limits without counting against shared monthly AI allowances"
+          ],
+          "output_formats": [
+            "Text"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Outputs are best treated as strong first drafts rather than publish-ready final copy, with meaningful brand-awareness improvements when brand voice settings are applied.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.canva.com/pricing/"
+        },
+        {
+          "app_name": "Adobe Acrobat AI",
+          "vendor": "Adobe",
+          "website": "https://www.adobe.com/acrobat/plans.html",
+          "category": "Document Intelligence & AI Productivity",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": "US$ 14.99/mo (Acrobat Standard)",
+            "notes": "Acrobat Studio is US$ 24.99/mo or US$ 34.99/mo, and Acrobat Studio for teams is US$ 29.99/mo per license."
+          },
+          "key_features": [
+            "AI Assistant for answering questions from documents",
+            "Transform documents into visual reports, presentations, and podcast-style audio overviews",
+            "PDF Spaces workspace supporting up to 100 files",
+            "Citations linking back to exact source locations in documents",
+            "Analyzer for enterprise document intelligence and structured data extraction"
+          ],
+          "output_formats": [
+            "PDF",
+            "Presentations",
+            "Audio / Podcasts",
+            "Visual reports / Infographics",
+            "Spreadsheets"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Grounds AI responses in documents with verifiable citations. Handles multiple file types including PDFs, slides, and spreadsheets.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.adobe.com/acrobat/pricing.html"
+        },
+        {
+          "app_name": "Microsoft 365 Copilot",
+          "vendor": "Microsoft",
+          "website": "https://www.microsoft.com",
+          "category": "AI Productivity Assistant",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": "There is no free trial, but Copilot Chat is available in tenant."
+          },
+          "paid_pricing": {
+            "cheapest_plan": "USD $21/user/month (Copilot Business add-on or Business Basic + Copilot Business bundle)",
+            "notes": "Enterprise plans priced at USD $30/user/month. Standalone Copilot Pro has been retired."
+          },
+          "key_features": [
+            "Work IQ context understanding",
+            "Copilot inside Teams and Microsoft 365 apps (Word, Outlook, etc.)",
+            "Pre-built agents like Researcher, Analyst, and Facilitator",
+            "Integration of frontier AI models (Claude Sonnet/Opus, GPT-5.5)"
+          ],
+          "output_formats": [
+            "Text",
+            "Documents",
+            "Spreadsheets",
+            "Presentations"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": null,
+          "confidence": 0.85,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.microsoft.com/microsoft-365/copilot"
+        },
+        {
+          "app_name": "Jotform Document Generator",
+          "vendor": "Jotform",
+          "website": "https://www.jotform.com",
+          "category": "Document Automation & E-Signature",
+          "free_tier": {
+            "available": true,
+            "credits": "10 Monthly Signed Documents",
+            "limits": "5 Forms, 100 Monthly Submissions, 1 User Individual Plan, 100 MB Available Space, 10,000 Monthly Form Views, 500 Total Submission Storage, 100 Fields per form, 10 Monthly Payment Submissions"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$34/month (Bronze plan billed annually)",
+            "notes": "Plans include Bronze ($34/mo billed annually), Silver ($39/mo billed annually), and Gold ($99/mo billed annually)."
+          },
+          "key_features": [
+            "Conditional logic for PDFs",
+            "Jotform Sign integration for ChatGPT and Claude",
+            "Generate documents and collect e-signatures",
+            "Automate follow-ups and route requests for approval",
+            "PDF Editor customization"
+          ],
+          "output_formats": [
+            "PDF",
+            ".docx"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Offers complete document automation and workflows integrated with form submissions and AI tools like ChatGPT and Claude.",
+          "confidence": 0.85,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.jotform.com/pricing/"
+        },
+        {
+          "app_name": "Slaide",
+          "vendor": null,
+          "website": "https://slaide.com/pricing",
+          "category": "Presentation",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": null
+          },
+          "key_features": [],
+          "output_formats": [],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": "No page text was available for Slaide, and search snippets are unrelated.",
+          "confidence": 0.1,
+          "_extracted_by": "gemini",
+          "source_url": "https://slaide.com/pricing"
+        },
+        {
+          "app_name": "Liner Write",
+          "vendor": null,
+          "website": "https://getliner.com/pricing",
+          "category": "AI Writing",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": null
+          },
+          "key_features": [],
+          "output_formats": [],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": null,
+          "confidence": 0.1,
+          "_extracted_by": "gemini",
+          "source_url": "https://getliner.com/pricing"
+        },
+        {
+          "app_name": "Skywork",
+          "vendor": "Kunlun Tech (\u6606\u4ed1\u4e07\u7ef4)",
+          "website": "https://skywork.ai",
+          "category": "AI Agent / Team Collaboration",
+          "free_tier": {
+            "available": null,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": "In-app membership subscription and credit purchase are available."
+          },
+          "key_features": [
+            "Skywork Tags (AI agent integration into Slack, Lark/Feishu, DingTalk, Discord, and Telegram group chats)",
+            "Team-shared AI agent with transparent context and progress",
+            "Skywork Design (canvas-based UI and design tool)",
+            "Dynamic Workflows (parallel scheduling of multiple AI agents)",
+            "Credit usage details and in-app subscriptions"
+          ],
+          "output_formats": [
+            "Markdown"
+          ],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": null,
+          "confidence": 0.8,
+          "_extracted_by": "gemini",
+          "source_url": "https://skywork.ai/pricing"
+        },
+        {
+          "app_name": "Type",
+          "vendor": null,
+          "website": "https://type.com",
+          "category": "AI Agents & Productivity",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": null
+          },
+          "key_features": [
+            "AI agents and managed agents",
+            "Model picker supporting Gemini and other models",
+            "Spaces and thread management",
+            "Slack integration and settings",
+            "Activity triggers and automations",
+            "iPhone app for running agents on mobile"
+          ],
+          "output_formats": [],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": "Pricing page text was empty in the provided context, so pricing and support details could not be extracted from official pricing data.",
+          "confidence": 0.6,
+          "_extracted_by": "gemini",
+          "source_url": "https://type.ai/pricing"
+        },
+        {
+          "app_name": "Sembly",
+          "vendor": "Sembly AI",
+          "website": "https://www.sembly.ai",
+          "category": "AI Meeting Notes & Presentation/Document Generation",
+          "free_tier": {
+            "available": true,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$14 / month (or $120 / annual for Basic)",
+            "notes": "Plans include Basic ($14/mo or $10-12/mo billed annually), Pro ($29/mo or $20-24/mo billed annually), MAX ($39/mo or $30/mo billed annually), and Enterprise (Custom)."
+          },
+          "key_features": [
+            "Meeting recording, transcription, and notes",
+            "Agentic AI platform for presentations, proposals, case studies, and reports",
+            "Automatic branding derivation from website URLs",
+            "Context assembly from files, meetings, and CRM data",
+            "Studio for client-ready slide decks and documents",
+            "Semblian 2.0 personal helper",
+            "Multi-language support (over 45 languages)"
+          ],
+          "output_formats": [
+            "Presentations",
+            "Slide decks",
+            "Proposals",
+            "Case studies",
+            "Reports",
+            "One-pagers"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Sembly 3.0 integrates traditional meeting transcription and notes with an agentic AI studio for creating fully branded, client-ready deliverables.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.sembly.ai/pricing/"
+        },
+        {
+          "app_name": "QwenWork",
+          "vendor": "Alibaba",
+          "website": "https://www.qwenwork.cn",
+          "category": "AI Productivity Platform / Agent OS",
+          "free_tier": {
+            "available": true,
+            "credits": "300 new-user credits (3-month validity), plus 100 credits per month",
+            "limits": "10 parallel tasks, 5 publishable web pages, 10G cloud storage, no access password or database storage for published pages"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "28 \u5143/\u6708 (Personal Basic / \u00a528/month or $20/month depending on region)",
+            "notes": "Personal plans include Basic (\u00a528/mo), Standard (\u00a598/mo), and Advanced (\u00a5198/mo), with annual and auto-renewing monthly discounts available. Enterprise edition subscription also available."
+          },
+          "key_features": [
+            "Voice Input",
+            "Scheduled Tasks",
+            "Connectors for third-party apps",
+            "Cloud Computer background task execution",
+            "Remote Control across devices",
+            "Professional SaaS app integrations (over 20 third-party applications)",
+            "Data Space for managing files, documents, and AI tables",
+            "Agent ecosystem with Skills, Connectors, and Expert Suites"
+          ],
+          "output_formats": [
+            "Text",
+            "Slides / Decks",
+            "Videos",
+            "Images",
+            "Web pages",
+            "Documents"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Enterprise-grade AI productivity platform integrating over 20 professional SaaS tools directly into the agent interface, supporting multi-account data isolation and multi-modal generation.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://qwenwork.aliyun.com/"
+        },
+        {
+          "app_name": "Watto AI",
+          "vendor": "Salesforce",
+          "website": "https://www.watto.ai",
+          "category": "AI Document Generation & Voice Agents",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$5 per month",
+            "notes": "Basic Plan is $5/mo with 7 Document Generations and Basic Integrations. Unlimited Plan is $20/mo with unlimited document generations and 10+ premium integrations. Enterprise/custom tiers also available."
+          },
+          "key_features": [
+            "Basic Integrations",
+            "7 Document Generations",
+            "Watto Chat",
+            "Unlimited Document Generations",
+            "10+ Premium Integrations like Jira, Confluence etc.",
+            "AI Reviews",
+            "15 Premium Templates",
+            "Custom Integrations",
+            "User Role Management",
+            "SAML, SSO",
+            "White Glove Onboarding Service",
+            "Dedicated Engineering Support"
+          ],
+          "output_formats": [
+            "Documents",
+            "Reports",
+            "PRDs",
+            "White Papers"
+          ],
+          "support": {
+            "channels": [],
+            "notes": "Includes White Glove Onboarding Service and Dedicated Engineering Support on higher-tier plans."
+          },
+          "quality_notes": "Watto AI was acquired by Salesforce in early 2026 and integrated into Agentforce; the independent service has wound down.",
+          "confidence": 0.9,
+          "_extracted_by": "gemini",
+          "source_url": "https://watto.ai"
+        },
+        {
+          "app_name": "Capitol AI",
+          "vendor": "Capitol AI",
+          "website": "https://www.capitol.ai",
+          "category": "Enterprise AI / Agentic Workflows",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": null,
+            "notes": "Custom enterprise quote. Demo-led sales process with pricing based on contract duration, terms, and usage."
+          },
+          "key_features": [
+            "Enterprise-grade LLM orchestration",
+            "Citation-embedded verification",
+            "Retrieval-augmented generation (RAG)",
+            "Governed agentic workflows",
+            "Model independence",
+            "Secure deployment and auditable artifacts"
+          ],
+          "output_formats": [],
+          "support": {
+            "channels": [
+              "email"
+            ],
+            "notes": "Support email available at support@capitol.ai"
+          },
+          "quality_notes": "Repositioned from consumer-facing storytelling to a secure, enterprise agentic-workflow platform for regulated and high-stakes organizations.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://capitol.ai"
+        },
+        {
+          "app_name": "Cobl.ai",
+          "vendor": null,
+          "website": "https://www.cobl.ai",
+          "category": "AI Sales Agent & RFP Response Generator",
+          "free_tier": {
+            "available": true,
+            "credits": null,
+            "limits": "15 days"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "\u20ac49/month billed annually",
+            "notes": "Billed based on work/credits rather than seats, includes unlimited users. Capacities range from 1,500 to 40,000+ credits per month."
+          },
+          "key_features": [
+            "AI sales agent integrated with ChatGPT, Claude, Copilot, and Mistral",
+            "Deal context and tracking from emails, calls, and CRM data",
+            "RFP response generation and compliance checking",
+            "Excel editing inside the workspace",
+            "Connectors for CRM, meetings, collaboration tools, and file storage"
+          ],
+          "output_formats": [
+            "Spreadsheets",
+            "Presentations/Decks",
+            "Proposals",
+            "Emails",
+            "Technical memos"
+          ],
+          "support": {
+            "channels": [],
+            "notes": null
+          },
+          "quality_notes": null,
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://cobl.ai"
+        },
+        {
+          "app_name": "Google Gemini Docs",
+          "vendor": "Google",
+          "website": "https://workspace.google.com/products/docs/ai/",
+          "category": "AI Writing Assistant",
+          "free_tier": {
+            "available": false,
+            "credits": null,
+            "limits": null
+          },
+          "paid_pricing": {
+            "cheapest_plan": "Google AI Ultra and Pro subscribers / Google Workspace plan (Business Standard or higher)",
+            "notes": "Requires an eligible Google Workspace or Google AI plan (not available on Business Starter as of late 2026)."
+          },
+          "key_features": [
+            "Context-aware document generation and drafting across Drive, Gmail, Chat, and the web",
+            "Help me create experience for fully formatted first drafts",
+            "Refine, rewrite, shorten, or restructure text using inline prompts or suggestions",
+            "Custom persistent instructions for style, tone, and formatting preferences",
+            "Multi-language support for 19+ languages"
+          ],
+          "output_formats": [
+            "Google Docs",
+            "Markdown",
+            "TXT",
+            "PDF"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": null
+          },
+          "quality_notes": "Generative AI is experimental; side panel history may not persist across page refreshes unless inserted into the document.",
+          "confidence": 0.85,
+          "_extracted_by": "gemini",
+          "source_url": "https://one.google.com/about/plans"
+        },
+        {
+          "app_name": "AI Doc Maker",
+          "vendor": null,
+          "website": "https://www.aidocmaker.com/",
+          "category": "Productivity",
+          "free_tier": {
+            "available": true,
+            "credits": "100 Premium credits per month",
+            "limits": "50 chat requests every 3 hours, 200K input tokens limit, 30K voiceover characters per month"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "Standard",
+            "notes": "Paid plans (Standard and Premium) are billed annually and include a 7-day free trial."
+          },
+          "key_features": [
+            "AI Document Generator",
+            "PDF and Word document generation",
+            "Presentations and slide maker",
+            "Spreadsheet and Excel generator",
+            "AI Voice Generator / voiceovers",
+            "Agentic AI-managed workspace",
+            "Chat to edit and refine drafts",
+            "File uploads for content import"
+          ],
+          "output_formats": [
+            "PDF",
+            "Word",
+            "Presentations",
+            "Spreadsheets",
+            "Audio / Voiceovers"
+          ],
+          "support": {
+            "channels": [
+              "help_center"
+            ],
+            "notes": "Subscription and billing management via Stripe portal."
+          },
+          "quality_notes": "Creates up to 15-page reports instantly from a prompt. Standard and Premium tiers include larger file upload limits (up to 500 and 2,500 pages) and Pro mode.",
+          "confidence": 0.95,
+          "_extracted_by": "gemini",
+          "source_url": "https://aidocmaker.com"
+        },
+        {
+          "app_name": "PandaDoc",
+          "vendor": "PandaDoc",
+          "website": "https://www.pandadoc.com",
+          "category": "Contract & Document Management / E-Signatures",
+          "free_tier": {
+            "available": true,
+            "credits": null,
+            "limits": "Create 5 documents per month"
+          },
+          "paid_pricing": {
+            "cheapest_plan": "$19 USD per seat per month (billed annually)",
+            "notes": "Starter plan is $19-$25/seat/month depending on billing and recent updates, Business plan is $49/user/mo billed annually."
+          },
+          "key_features": [
+            "Rich media drag and drop document editor",
+            "Real-time tracking and notifications",
+            "Unlimited document uploads and e-Signatures (on paid plans)",
+            "Quote builder",
+            "AI data extraction and document digest",
+            "Contract lifecycle management (CLM)",
+            "Native Microsoft Word editing",
+            "Centralized contract repository"
+          ],
+          "output_formats": [
+            "PDF",
+            "Microsoft Word"
+          ],
+          "support": {
+            "channels": [
+              "email",
+              "chat",
+              "help_center"
+            ],
+            "notes": "24/7 email and chat support available"
+          },
+          "quality_notes": null,
+          "confidence": 0.85,
+          "_extracted_by": "gemini",
+          "source_url": "https://www.pandadoc.com/pricing/"
+        }
+      ],
+      "work_log": [
+        {
+          "kind": "search",
+          "query": "ChatGPT Work new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "ChatGPT Work new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "ChatGPT Work pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "ChatGPT Work pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://openai.com/chatgpt/pricing/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:ChatGPT Work",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:ChatGPT Work",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:ChatGPT Work",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:ChatGPT Work",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Claude Cowork new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Claude Cowork new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Claude Cowork pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Claude Cowork pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.anthropic.com/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Claude Cowork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Claude Cowork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Claude Cowork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Claude Cowork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Gamma new update announcement 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Gamma pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Gamma pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://gamma.app/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Gamma",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Gamma",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Gamma",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Gamma",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Notion AI new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Notion AI new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Notion AI pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Notion AI pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.notion.com/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Notion AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Notion AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Notion AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Notion AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Canva Magic Write new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Canva Magic Write new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Canva Magic Write pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Canva Magic Write pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.canva.com/pricing/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Canva Magic Write",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Canva Magic Write",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Canva Magic Write",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Canva Magic Write",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Adobe Acrobat AI new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Adobe Acrobat AI new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Adobe Acrobat AI pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Adobe Acrobat AI pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.adobe.com/acrobat/pricing.html",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Adobe Acrobat AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Adobe Acrobat AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Adobe Acrobat AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Adobe Acrobat AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Microsoft 365 Copilot new update announcement 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Microsoft 365 Copilot pricing or feature change 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.microsoft.com/microsoft-365/copilot",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Microsoft 365 Copilot",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Microsoft 365 Copilot",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Microsoft 365 Copilot",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Microsoft 365 Copilot",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Jotform Document Generator new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Jotform Document Generator new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Jotform Document Generator pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Jotform Document Generator pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.jotform.com/pricing/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Jotform Document Generator",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Jotform Document Generator",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Jotform Document Generator",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Jotform Document Generator",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Slaide new update announcement 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Slaide pricing or feature change 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://slaide.com/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Slaide",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Slaide",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Slaide",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Slaide",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Liner Write new update announcement 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Liner Write pricing or feature change 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://getliner.com/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Liner Write",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Liner Write",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Liner Write",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Liner Write",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Skywork new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Skywork new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Skywork pricing or feature change 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://skywork.ai/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Skywork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Skywork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Skywork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Skywork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Type new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Type new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Type pricing or feature change 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://type.ai/pricing",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Type",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Type",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Type",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Type",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Sembly new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Sembly new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Sembly pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Sembly pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.sembly.ai/pricing/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Sembly",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Sembly",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Sembly",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Sembly",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "QwenWork new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "QwenWork new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "QwenWork pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "QwenWork pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://qwenwork.aliyun.com/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:QwenWork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:QwenWork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:QwenWork",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:QwenWork",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Watto AI new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Watto AI new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Watto AI pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Watto AI pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://watto.ai",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Watto AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Watto AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Watto AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Watto AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Capitol AI new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Capitol AI new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Capitol AI pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Capitol AI pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://capitol.ai",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Capitol AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Capitol AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Capitol AI",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Capitol AI",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Cobl.ai new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Cobl.ai new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Cobl.ai pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Cobl.ai pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://cobl.ai",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Cobl.ai",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Cobl.ai",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Cobl.ai",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Cobl.ai",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "Google Gemini Docs new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Google Gemini Docs new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Google Gemini Docs pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Google Gemini Docs pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://one.google.com/about/plans",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Google Gemini Docs",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:Google Gemini Docs",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Google Gemini Docs",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:Google Gemini Docs",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "AI Doc Maker new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI Doc Maker new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI Doc Maker pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI Doc Maker pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://aidocmaker.com",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:AI Doc Maker",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:AI Doc Maker",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:AI Doc Maker",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:AI Doc Maker",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "PandaDoc new update announcement 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "PandaDoc new update announcement 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "PandaDoc pricing or feature change 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "PandaDoc pricing or feature change 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "fetch",
+          "url": "https://www.pandadoc.com/pricing/",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/scrape"
+        },
+        {
+          "kind": "llm",
+          "task": "extract:PandaDoc",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "extract:PandaDoc",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "llm",
+          "task": "diff:PandaDoc",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "diff:PandaDoc",
+          "model": "gemini",
+          "status": "ok"
+        },
+        {
+          "kind": "search",
+          "query": "new AI document generator launched this week",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "new AI document generator launched this week",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "new AI writing assistant launch 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "new AI writing assistant launch 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Product Hunt document tool this month",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Product Hunt document tool this month",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI presentation tool new release",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI presentation tool new release",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI contract generator new launch",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "YC batch AI document startup",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI proposal software new tool 2026",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "just launched AI doc app",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "just launched AI doc app",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "new entrant document automation",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "new entrant document automation",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI document startup funding this week",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI document startup funding this week",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "new AI spreadsheet tool 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "new AI spreadsheet tool 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI report generator launch this month",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Notion alternative new 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "Notion alternative new 2026",
+          "provider": "exa",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "Gamma alternative new tool",
+          "provider": "you.com",
+          "hits": 5
+        },
+        {
+          "kind": "search",
+          "query": "AI doc app Show HN 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI doc app Show HN 2026",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "search",
+          "query": "AI powerpoint generator new",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI powerpoint generator new",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "search",
+          "query": "AI resume tool new launch",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI resume tool new launch",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "search",
+          "query": "AI invoice generator new 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI invoice generator new 2026",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "search",
+          "query": "AI legal document startup 2026",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI legal document startup 2026",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "search",
+          "query": "AI technical doc generator new",
+          "provider": "you.com",
+          "error": "You.com rate limited"
+        },
+        {
+          "kind": "search",
+          "query": "AI technical doc generator new",
+          "provider": "firecrawl",
+          "error": "410 Client Error: Gone for url: https://api.firecrawl.dev/v1/search"
+        },
+        {
+          "kind": "llm",
+          "task": "competitor_scan",
+          "model": "nemotron",
+          "status": "failed",
+          "error": "Error code: 410 - {'type': 'about:blank', 'title': 'Gone', 'status': 410, 'detail': \"The model 'nvidia/nemotron-3-super-120b-a12b' has reached its end of life on 2026-10-03T09:00:00Z and is no longer "
+        },
+        {
+          "kind": "llm",
+          "task": "competitor_scan",
+          "model": "gemini",
+          "status": "ok"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "mode": "watch",
       "started_at": "2026-12-14T19:51:43.185110+00:00",
