@@ -4,35 +4,36 @@
       "app_name": "ChatGPT Work",
       "vendor": "OpenAI",
       "website": "https://openai.com",
-      "category": "Artificial Intelligence / Productivity",
+      "category": "AI Productivity & Agentic Assistant",
       "free_tier": {
-        "available": false,
+        "available": true,
         "credits": null,
-        "limits": "ChatGPT Work isn't sold separately and is gated by your plan and metered against it."
+        "limits": "Limited (desktop app)"
       },
       "paid_pricing": {
-        "cheapest_plan": "$20 per user per month billed annually (Business Standard seat)",
-        "notes": "ChatGPT Work is gated by your plan (such as Business or Enterprise plans). Business Standard seats cost $20/month billed annually or $25/month billed monthly; Premium seats cost $100/month billed annually or $125/month billed monthly."
+        "cheapest_plan": null,
+        "notes": "Available across Plus, Pro, Business, and Enterprise tiers (capabilities recently merged into main ChatGPT conversation experience)."
       },
       "key_features": [
-        "Model selection and updates",
-        "Workspace settings",
-        "Integrated work tools and tasks",
-        "Team and enterprise collaboration features"
+        "Agentic capabilities to take action across apps and files",
+        "Unified chat and work experience in a single conversation",
+        "Create and edit files",
+        "Building websites and creating slides",
+        "Web browsing and task execution"
       ],
       "output_formats": [
-        "Text",
-        "Code",
-        "Browser automation actions"
+        "text",
+        "files",
+        "websites",
+        "slides"
       ],
       "support": {
         "channels": [
-          "email",
           "help_center"
         ],
-        "notes": "Support is accessible via the OpenAI Help Center and release notes updates."
+        "notes": null
       },
-      "quality_notes": "Pricing and availability details are derived from 2026 third-party pricing analyses and OpenAI release documentation as no dedicated standalone pricing page text was provided.",
+      "quality_notes": "OpenAI integrated the separate Work tab capabilities directly into the main ChatGPT experience for Plus, Pro, Business, and Enterprise users.",
       "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://openai.com/chatgpt/pricing/"
@@ -41,30 +42,31 @@
       "app_name": "Claude Cowork",
       "vendor": "Anthropic",
       "website": "https://claude.com",
-      "category": "AI Assistant & Productivity",
+      "category": "AI Assistant / Productivity",
       "free_tier": {
-        "available": true,
+        "available": false,
         "credits": null,
-        "limits": "Includes Claude Design, Slides, and Docs, but excludes Cowork tasks or scheduled tasks."
+        "limits": "Available on paid plans (Pro, Max, Ultra, Team, and Enterprise)"
       },
       "paid_pricing": {
-        "cheapest_plan": "$20/month (Pro plan)",
-        "notes": "Paid tiers include Pro ($20/mo), Max ($100-200/mo), Team, and Enterprise plans, offering full Cowork access with varying usage limits."
+        "cheapest_plan": "$17 per month (Pro plan with annual subscription, or $20 billed monthly)",
+        "notes": "Also available on Max, Ultra, Team, and Enterprise plans"
       },
       "key_features": [
-        "Merged Chat and Cowork interface",
-        "Claude Docs and Claude Slides",
+        "Unified chat and Cowork experience",
+        "Built-in browser for navigating, reading, clicking, and filling forms",
+        "Claude Docs and Claude Slides generation",
         "Claude Design integration",
-        "Built-in browser for web navigation and form filling",
-        "Cloud-hosted background tasks",
-        "Document and report generation"
+        "Background task execution",
+        "Slack plugin integration (Team plan)"
       ],
       "output_formats": [
         "PowerPoint",
         "PDF",
-        "Spreadsheets",
+        "Editable files",
         "Reports",
-        "Documents"
+        "Spreadsheets",
+        "Presentations"
       ],
       "support": {
         "channels": [
@@ -72,7 +74,7 @@
         ],
         "notes": null
       },
-      "quality_notes": "Claude Cowork has been merged into the main Claude chat interface by Anthropic, removing the need for a separate app or tab while retaining its agentic capabilities across Pro, Max, Ultra, and Team plans.",
+      "quality_notes": "Claude Cowork allows Claude to take on complex work like research, reports, spreadsheets, and presentations, and has a built-in browser to handle web-based tasks.",
       "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://www.anthropic.com/pricing"
@@ -81,56 +83,56 @@
       "app_name": "Gamma",
       "vendor": null,
       "website": "https://gamma.app",
-      "category": "AI Presentation & Visual Communication",
+      "category": "AI Presentation & Document Generator",
       "free_tier": {
         "available": true,
-        "credits": "400 signup credits",
-        "limits": "Credits do not refresh"
+        "credits": "400 credits at signup",
+        "limits": "Create up to 10 slides per prompt"
       },
       "paid_pricing": {
-        "cheapest_plan": "$9/month",
-        "notes": "Plus plan is $9/month billed annually ($108/year); Pro ($18), Ultra ($90), and Team/Business plans also available."
+        "cheapest_plan": "$9 / month",
+        "notes": "Plus plan is $9/mo billed annually ($12/mo monthly); Pro is $18/mo billed annually ($25/mo monthly); Ultra is $90/mo billed annually ($100/mo monthly)."
       },
       "key_features": [
-        "AI-powered generation of presentations, slides, and webpages",
-        "Up to 100 slides per prompt",
-        "Removal of Gamma branding on paid plans",
-        "API, MCP Server, and integrations"
+        "AI-powered presentations, docs, websites, social posts, and images",
+        "Import from PDF & PPTX",
+        "Brand import (colors, fonts, logos, imagery)",
+        "Custom skills and repeatable workflows",
+        "API and MCP Server access"
       ],
       "output_formats": [
-        "Presentations",
-        "Slides",
-        "Webpages"
+        "PDF",
+        "PPTX",
+        "PNG",
+        "Google Slides"
       ],
       "support": {
-        "channels": [
-          "help_center"
-        ],
+        "channels": [],
         "notes": null
       },
-      "quality_notes": "Updated for Gamma 5, focused on eliminating the 'AI smell' from AI-generated content.",
+      "quality_notes": "Extracted pricing and features from snippets as page text was empty.",
       "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://gamma.app/pricing"
     },
     "Notion AI": {
       "app_name": "Notion AI",
-      "vendor": "Notion",
+      "vendor": "Notion Labs, Inc.",
       "website": "https://www.notion.com",
-      "category": "AI Assistant & Workspace",
+      "category": "Productivity & AI Assistants",
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "Limited trial available for Free and Plus plans"
+        "limits": "Limited trial available for Free and Plus users"
       },
       "paid_pricing": {
-        "cheapest_plan": "$20/seat on Business",
-        "notes": "Standalone $10 add-on was retired; AI features are fully included starting from the Business plan."
+        "cheapest_plan": "Business plan",
+        "notes": "Standalone $10 AI add-on was retired; AI features are included starting from the Business plan."
       },
       "key_features": [
         "Notion Agents",
         "AI Meeting Notes",
-        "Enterprise search",
+        "Enterprise Search",
         "Bring your own AI (BYOK)",
         "Notion MCP",
         "AI Command Center"
@@ -142,8 +144,8 @@
         ],
         "notes": null
       },
-      "quality_notes": "Pricing page text was unavailable; data extracted from search snippets regarding 2026 updates.",
-      "confidence": 0.8,
+      "quality_notes": "Pricing and feature details extracted from 2026 search snippets as direct page text was not provided.",
+      "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://www.notion.com/pricing"
     },
@@ -151,24 +153,61 @@
       "app_name": "Canva Magic Write",
       "vendor": "Canva",
       "website": "https://www.canva.com",
-      "category": "AI Text Generator",
+      "category": "AI Writing Assistant",
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "Limited AI allowance to try Canva's AI tools; Standard tools draw from the monthly allowance."
+        "limits": null
       },
       "paid_pricing": {
-        "cheapest_plan": "US$144 a year for one person (Pro)",
-        "notes": "Magic Write can be used abundantly on paid plans and does not count against the monthly AI allowance."
+        "cheapest_plan": null,
+        "notes": null
       },
       "key_features": [
-        "Draft copy",
-        "Reword text",
-        "Summarise text",
-        "In-context drafting inside docs, presentations, and social designs"
+        "AI writing assistance within any design",
+        "Generates social, web, and email copy",
+        "Transforms text into tone of voice variations"
       ],
       "output_formats": [
         "Text"
+      ],
+      "support": {
+        "channels": [],
+        "notes": null
+      },
+      "quality_notes": null,
+      "confidence": 0.5,
+      "_extracted_by": "gemini",
+      "source_url": "https://www.canva.com/pricing/"
+    },
+    "Adobe Acrobat AI": {
+      "app_name": "Adobe Acrobat AI",
+      "vendor": "Adobe",
+      "website": "https://www.adobe.com/acrobat/plans.html",
+      "category": "Document Productivity & AI Assistant",
+      "free_tier": {
+        "available": true,
+        "credits": null,
+        "limits": "Plans may include a limited number of Requests for AI Assistant at no additional charge."
+      },
+      "paid_pricing": {
+        "cheapest_plan": "US$24.99/mo",
+        "notes": "Acrobat Studio plan includes PDF tools, PDF Spaces, Acrobat AI Assistant, and Adobe Express Premium."
+      },
+      "key_features": [
+        "Ask questions across one or more documents using natural language",
+        "Summarize long or complex files and surface key takeaways",
+        "Transform documents into presentations, visuals, and podcast-style audio summaries",
+        "Receive responses with citations linking back to exact source locations",
+        "PDF Spaces for sharing insights, documents, and context",
+        "Edit, format, highlight, and redact PDF text via chat"
+      ],
+      "output_formats": [
+        "PDF",
+        "Slides",
+        "Presentations",
+        "Audio / Podcasts",
+        "Visual summaries"
       ],
       "support": {
         "channels": [
@@ -177,53 +216,14 @@
         "notes": null
       },
       "quality_notes": null,
-      "confidence": 0.85,
-      "_extracted_by": "gemini",
-      "source_url": "https://www.canva.com/pricing/"
-    },
-    "Adobe Acrobat AI": {
-      "app_name": "Adobe Acrobat AI",
-      "vendor": "Adobe",
-      "website": "https://www.adobe.com/acrobat/plans.html",
-      "category": "Document AI & Productivity",
-      "free_tier": {
-        "available": true,
-        "credits": null,
-        "limits": "Plans may include a limited number of Requests for AI Assistant at no additional charge."
-      },
-      "paid_pricing": {
-        "cheapest_plan": "$99/mo per license",
-        "notes": "Acrobat Studio for teams is priced at 99/mo per license and includes Acrobat Pro, AI Assistant, and admin features."
-      },
-      "key_features": [
-        "AI Assistant for natural language Q&A across documents",
-        "Document summarization and key takeaway extraction",
-        "Transform documents into presentations and podcast-style overviews",
-        "Citations linking back to exact source locations",
-        "PDF Spaces collaborative workspace",
-        "Adobe Productivity Agent for connecting shared document repositories"
-      ],
-      "output_formats": [
-        "PDF",
-        "Presentations",
-        "Audio/Podcast overviews",
-        "Visuals/Infographics"
-      ],
-      "support": {
-        "channels": [
-          "help_center"
-        ],
-        "notes": null
-      },
-      "quality_notes": "Pricing page text was empty in the prompt, so pricing details were extracted from the search snippets.",
-      "confidence": 0.8,
+      "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://www.adobe.com/acrobat/pricing.html"
     },
     "Microsoft 365 Copilot": {
       "app_name": "Microsoft 365 Copilot",
       "vendor": "Microsoft",
-      "website": "https://www.microsoft.com/en-us/microsoft-365-copilot/pricing",
+      "website": "https://www.microsoft.com",
       "category": "AI Productivity Assistant",
       "free_tier": {
         "available": false,
@@ -231,21 +231,20 @@
         "limits": null
       },
       "paid_pricing": {
-        "cheapest_plan": "$21 a user a month (Business add-on, with promos available), on top of a Microsoft 365 plan",
-        "notes": "Enterprise plan is $30 a user a month. Requires an underlying Microsoft 365 plan."
+        "cheapest_plan": "$21 per user per month (Business)",
+        "notes": "Requires an underlying Microsoft 365 subscription. Enterprise plan is $30 per user per month."
       },
       "key_features": [
-        "AI-powered productivity assistance in Microsoft 365 apps",
-        "Integration with Word, Excel, PowerPoint, Outlook, and Teams",
-        "Automated content generation and summarization",
-        "Enterprise data protection and security"
+        "AI-powered productivity assistance within Microsoft 365 apps",
+        "Document generation and summarization",
+        "Data analysis and insights",
+        "Email and meeting assistance"
       ],
       "output_formats": [
-        "text",
-        "documents",
-        "spreadsheets",
-        "presentations",
-        "emails"
+        "Text",
+        "Documents",
+        "Spreadsheets",
+        "Presentations"
       ],
       "support": {
         "channels": [
@@ -253,10 +252,10 @@
           "email",
           "chat"
         ],
-        "notes": "Support provided through Microsoft Learn, Microsoft Tech Community, and Microsoft commercial licensing support channels."
+        "notes": null
       },
-      "quality_notes": "Pricing details are sourced from 2026 blogs and third-party partner analyses, as exact official page text was not provided in the snippets.",
-      "confidence": 0.8,
+      "quality_notes": null,
+      "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://www.microsoft.com/microsoft-365/copilot"
     },
@@ -264,24 +263,26 @@
       "app_name": "Jotform Document Generator",
       "vendor": "Jotform",
       "website": "https://www.jotform.com",
-      "category": "Document Generation & Form Builder",
+      "category": "Document Automation & Form Building",
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "Starter plan limits apply"
+        "limits": "5 Forms, 100 Monthly Submissions, 100 MB Available Space, 10,000 Monthly Form Views, 500 Total Submission Storage, 100 Fields per form, 10 Monthly Payment Submissions, 10 Monthly Signed Documents"
       },
       "paid_pricing": {
-        "cheapest_plan": "$19 per month",
-        "notes": "Paid plans start at $19 per month according to main pricing, with other sources citing plans ranging from $34 to $99/mo."
+        "cheapest_plan": "$34/month billed annually (Bronze plan)",
+        "notes": "Bronze plan is $39/month when billed monthly or $34/month when billed annually. Silver and Gold plans also available."
       },
       "key_features": [
-        "Turn form responses into professional PDF documents",
-        "Customize, share, and download generated documents",
-        "AI-powered form and document creation",
-        "Import table data and customize PDFs"
+        "Automated document workflows",
+        "Transform collected form responses into professional PDF and .docx documents",
+        "Drag-and-drop editing tools",
+        "1,900+ ready-made templates",
+        "Built-in e-signature capabilities"
       ],
       "output_formats": [
-        "PDF"
+        "PDF",
+        ".docx"
       ],
       "support": {
         "channels": [
@@ -290,8 +291,8 @@
         ],
         "notes": null
       },
-      "quality_notes": "Page text was not provided in the prompt, so details are gathered from search snippets referencing Jotform and its PDF Editor/Document generation features.",
-      "confidence": 0.8,
+      "quality_notes": "Jotform Document Generator integrates PDF generation and e-signatures directly into Jotform's form builder and workflow ecosystem.",
+      "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://www.jotform.com/pricing/"
     },
@@ -303,20 +304,20 @@
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "Start free with no card"
+        "limits": "Start free with no card, usage allowance depends on plan"
       },
       "paid_pricing": {
         "cheapest_plan": "\u20ac7.99/mo",
-        "notes": "Available plans include Free, Plus, Pro, and Max"
+        "notes": "Plans include Free, Plus, Pro, and Max"
       },
       "key_features": [
+        "Generates presentations, reports and one-pagers from a text brief",
         "Chrome extension",
         "ChatGPT and Claude connection",
         "PDF and Word conversion",
         "Collaboration",
         "New editor",
-        "130 fonts",
-        "Generates presentations, reports and one-pagers from a text brief"
+        "130 fonts"
       ],
       "output_formats": [
         "PowerPoint",
@@ -327,7 +328,7 @@
         "channels": [],
         "notes": null
       },
-      "quality_notes": null,
+      "quality_notes": "Extracted from search snippets as page text was unavailable.",
       "confidence": 0.8,
       "_extracted_by": "gemini",
       "source_url": "https://slaide.com/pricing"
@@ -336,107 +337,106 @@
       "app_name": "Liner Write",
       "vendor": "Liner",
       "website": "https://liner.com",
-      "category": "Writing & Chat AI",
-      "free_tier": {
-        "available": true,
-        "credits": "100 credits/month (or week per recent updates)",
-        "limits": "1 file upload/day (up to 25MB/file), answers with ads"
-      },
-      "paid_pricing": {
-        "cheapest_plan": "$14.99/month (billed annually) or $17.99/month",
-        "notes": "Pro plan is $17.99/month or $14.99/month billed annually. Max plan is $35.99/month or $29.99/month billed annually. One subscription covers Liner, Liner Scholar, and Liner Write."
-      },
-      "key_features": [
-        "AI-powered business document editing and writing",
-        "Real-time editing and formatting via conversational interface",
-        "Document proofreading and grammar checking",
-        "Draft revision suggestions and next-step prompts",
-        "Slide Generation to convert documents into PPT presentations",
-        "Mobile app integration with a 'Write' tab for cross-device workflow"
-      ],
-      "output_formats": [
-        "PPT Slides",
-        "Text documents"
-      ],
-      "support": {
-        "channels": [
-          "help_center"
-        ],
-        "notes": null
-      },
-      "quality_notes": "Boasts a 93.7 SimpleQA score to reduce hallucinations for high-stakes professional documents. Free exports are available, but users note that generations can quickly consume free credits and first drafts may occasionally ignore length or citation constraints.",
-      "confidence": 0.95,
-      "_extracted_by": "gemini",
-      "source_url": "https://getliner.com/pricing"
-    },
-    "Skywork": {
-      "app_name": "Skywork",
-      "vendor": "Skywork AI",
-      "website": "https://skywork.ai",
-      "category": "AI Agents & Productivity",
-      "free_tier": {
-        "available": true,
-        "credits": "120 daily login bonus credits ($0 with no membership credits)",
-        "limits": "1 project, 10 downloads per month, files up to 10 MB, up to 2 devices online at the same time"
-      },
-      "paid_pricing": {
-        "cheapest_plan": "Basic AI+ note",
-        "notes": "Offers monthly AI credits, larger limits, and core AI features. Plans include monthly membership credits, daily login bonuses, and varying device/project limits."
-      },
-      "key_features": [
-        "AI agent features",
-        "Workflow improvements",
-        "Transcription and summaries",
-        "Knowledge base capacity",
-        "Markdown viewing and editing"
-      ],
-      "output_formats": [
-        "Markdown"
-      ],
-      "support": {
-        "channels": [
-          "email",
-          "help_center"
-        ],
-        "notes": null
-      },
-      "quality_notes": "Extracted from changelogs and membership pricing details indicating a credit-based tiered system.",
-      "confidence": 0.85,
-      "_extracted_by": "gemini",
-      "source_url": "https://skywork.ai/pricing"
-    },
-    "Type": {
-      "app_name": "Type",
-      "vendor": null,
-      "website": "https://type.com",
-      "category": "AI Agents / Productivity",
+      "category": "AI Writing & Document Editing Assistant",
       "free_tier": {
         "available": true,
         "credits": null,
         "limits": null
       },
       "paid_pricing": {
-        "cheapest_plan": "$8/month",
-        "notes": "Plans range from Basic, Pro, to Max with annual and monthly billing options."
+        "cheapest_plan": "$14.99 a month billed annually",
+        "notes": "Liner Pro plan available (also referenced at a monthly rate)."
       },
       "key_features": [
-        "AI agents",
-        "iOS mobile app",
-        "Automations and activity triggers",
-        "Team chat and thread management",
-        "Visual verification for agent changes"
+        "AI-powered business document and content editor",
+        "Document revision and proofreading (whole document or dragged selections)",
+        "Grammar checking",
+        "Next-step editorial and writing direction suggestions",
+        "Slide Generation to convert documents into PPT-style presentations",
+        "Cross-platform synchronization between mobile 'Writing' tab and web version",
+        "Powered by Liner Deep Research with low hallucination rates"
       ],
       "output_formats": [
-        "text",
-        "screenshots",
-        "videos"
+        "Text",
+        "PPT (Presentation Slides)"
       ],
       "support": {
         "channels": [],
         "notes": null
       },
-      "quality_notes": "Official page text was missing; data was extracted from search snippets relating to Type.com AI agents.",
-      "confidence": 0.6,
+      "quality_notes": "Boasts a 93.7 SimpleQA score and utilizes proprietary ranking models and RAG technology.",
+      "confidence": 0.85,
+      "_extracted_by": "gemini",
+      "source_url": "https://getliner.com/pricing"
+    },
+    "Skywork": {
+      "app_name": "Skywork",
+      "vendor": "\u6606\u4ed1\u4e07\u7ef4 (Kunlun Tech)",
+      "website": "https://skywork.ai",
+      "category": "AI Agent & Productivity Platform",
+      "free_tier": {
+        "available": true,
+        "credits": "120 daily login bonus credits ($0 with no membership credits)",
+        "limits": "Up to 2 devices online at the same time, 1 project, 10 downloads per month, files up to 10 MB"
+      },
+      "paid_pricing": {
+        "cheapest_plan": "$14.99 per month (Monthly Plan)",
+        "notes": "Includes plans like Basic AI+ note with 15,000 membership credits per month, larger file/project limits, and in-app membership subscriptions."
+      },
+      "key_features": [
+        "Skywork Design (design canvas for UI, prototypes, and layouts)",
+        "Dynamic Workflows (parallel multi-agent scheduling)",
+        "Skywork Tags (AI agents integrated into team chat tools like Slack, Lark/Feishu, DingTalk, Discord, Telegram)",
+        "24/7 Autonomous Cloud Workforce",
+        "Professional Skills for slides, documents, data analysis, research, and design",
+        "Transcription and summaries for recordings"
+      ],
+      "output_formats": [
+        "Markdown",
+        "Web",
+        "PPT",
+        "Figma layered files",
+        "ZIP"
+      ],
+      "support": {
+        "channels": [
+          "help_center"
+        ],
+        "notes": null
+      },
+      "quality_notes": "Skywork features advanced multi-agent workflows, team chat tool integrations (Skywork Tags), and a canvas design workspace. It utilizes a credit-based subscription model across desktop and web applications.",
+      "confidence": 0.95,
+      "_extracted_by": "gemini",
+      "source_url": "https://skywork.ai/pricing"
+    },
+    "Type": {
+      "app_name": "Type",
+      "vendor": null,
+      "website": "https://type.ai",
+      "category": "AI Writing Assistant",
+      "free_tier": {
+        "available": true,
+        "credits": "Limited free credits",
+        "limits": null
+      },
+      "paid_pricing": {
+        "cheapest_plan": "$6/mo",
+        "notes": "Basic plan is $6/mo ($72 billed annually), Pro is $12/mo ($144 billed annually), and Max is $48/mo ($576 billed annually). Prices reflect a 50% discount for annual billing."
+      },
+      "key_features": [
+        "Intelligent editor for long-form writing",
+        "Writing, editing, and publishing features",
+        "Premium AI models",
+        "Shared Skills Library",
+        "iOS app with support for quoting messages and browsing library cards"
+      ],
+      "output_formats": [],
+      "support": {
+        "channels": [],
+        "notes": null
+      },
+      "quality_notes": "Extracted from search snippets and pricing page text references since the direct page text was not provided.",
+      "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://type.ai/pricing"
     },
@@ -444,36 +444,37 @@
       "app_name": "Sembly",
       "vendor": "Sembly AI",
       "website": "https://www.sembly.ai",
-      "category": "AI Meeting Assistant & Agent",
+      "category": "AI Meeting Assistant & Agentic Presentation Platform",
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "Free plan available with basic features"
+        "limits": null
       },
       "paid_pricing": {
         "cheapest_plan": "$10 per month (Basic plan billed annually)",
-        "notes": "Annual billing lowers monthly rates: Basic drops to $10/mo ($120/yr), Pro to $20/mo ($240/yr), Max to $30/mo ($360/yr). Enterprise is custom."
+        "notes": "Self-serve plans include Basic ($14/mo monthly or $10/mo annual), Pro ($29/mo or $20/mo annual per user), MAX ($39/mo or $30/mo annual per user), and Enterprise with custom pricing."
       },
       "key_features": [
-        "AI meeting agent for recording online meetings",
-        "Generates meeting notes with tasks and key decisions",
-        "Prepares client proposals, presentations, and documents (Studio)",
-        "Meeting transcription and analysis",
-        "Integrations with work tools"
+        "Meeting recording, transcription, and notes",
+        "Studio for creating fully branded, client-ready presentations, proposals, case studies, and reports",
+        "Automatic brand derivation from a client website URL (logos, colors, fonts)",
+        "Multi-source context assembly from documents, meetings, and CRM content",
+        "Semblian 2.0 AI assistant included in Pro, MAX, and Enterprise plans",
+        "Support for over 45 languages"
       ],
       "output_formats": [
-        "Text",
+        "Presentations",
         "Slide decks",
-        "One-pagers",
-        "Proposals"
+        "Proposals",
+        "Case studies",
+        "Reports",
+        "One-pagers"
       ],
       "support": {
-        "channels": [
-          "help_center"
-        ],
+        "channels": [],
         "notes": null
       },
-      "quality_notes": "Sembly 3.0 introduces agentic capabilities, dividing the product into 'Notes' and 'Studio' for client-ready documents and presentations.",
+      "quality_notes": null,
       "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://www.sembly.ai/pricing/"
@@ -490,58 +491,52 @@
       },
       "paid_pricing": {
         "cheapest_plan": "$20 per month",
-        "notes": "Plus is $20/month or $192/year. Standard team plan is $30 per seat per month ($360/year)."
+        "notes": "Plus is $20/month with 2,000 credits (or $192/year); Standard team plan is $30/seat/month billed annually ($360/year); Premium has custom pricing."
       },
       "key_features": [
         "Merges 3 agents",
-        "Runs on web and desktop",
         "Builds files and sites",
         "Awareness feature",
-        "Workplace AI agent automation"
-      ],
-      "output_formats": [
-        "files",
-        "sites"
-      ],
-      "support": {
-        "channels": [
-          "email"
-        ],
-        "notes": null
-      },
-      "quality_notes": "International public beta launched August 26, 2026 by Alibaba's Qwen team.",
-      "confidence": 0.85,
-      "_extracted_by": "gemini",
-      "source_url": "https://qwenwork.aliyun.com/"
-    },
-    "Watto AI": {
-      "app_name": "Watto AI",
-      "vendor": "Watto AI",
-      "website": "https://www.watto.ai",
-      "category": "AI Document Creation & Reports",
-      "free_tier": {
-        "available": false,
-        "credits": null,
-        "limits": null
-      },
-      "paid_pricing": {
-        "cheapest_plan": null,
-        "notes": "Offers simple plans starting with 7 Document Generations based on snippet data."
-      },
-      "key_features": [
-        "Intelligent document creation",
-        "Integrate information from different platforms like Google Docs or Slack",
-        "Generate high-quality reports in seconds",
-        "Automate document creation and reviews for Product Managers",
-        "Develop AI Voice Agents"
+        "Web and desktop apps"
       ],
       "output_formats": [],
       "support": {
         "channels": [],
         "notes": null
       },
-      "quality_notes": "Positioned as AI-powered McKinsey-quality reports generator.",
-      "confidence": 0.6,
+      "quality_notes": "Extracted from search snippets due to lack of direct page text.",
+      "confidence": 0.8,
+      "_extracted_by": "gemini",
+      "source_url": "https://qwenwork.aliyun.com/"
+    },
+    "Watto AI": {
+      "app_name": "Watto AI",
+      "vendor": null,
+      "website": "https://www.watto.ai",
+      "category": "Document Creation",
+      "free_tier": {
+        "available": true,
+        "credits": "7 Document Generations",
+        "limits": null
+      },
+      "paid_pricing": {
+        "cheapest_plan": null,
+        "notes": null
+      },
+      "key_features": [
+        "Intelligent document creation",
+        "Integrate information from different platforms like Google Docs or Slack",
+        "Generate documents in desired format",
+        "Automated document creation and review for Product Managers",
+        "AI Voice Agents"
+      ],
+      "output_formats": [],
+      "support": {
+        "channels": [],
+        "notes": null
+      },
+      "quality_notes": "Positioned as AI-powered McKinsey-quality reports in seconds.",
+      "confidence": 0.8,
       "_extracted_by": "gemini",
       "source_url": "https://watto.ai"
     },
@@ -549,36 +544,33 @@
       "app_name": "Capitol AI",
       "vendor": "Capitol AI",
       "website": "https://www.capitol.ai",
-      "category": "Enterprise Research & Workflow Platform",
+      "category": "Enterprise AI Workflows & Platform",
       "free_tier": {
-        "available": null,
+        "available": false,
         "credits": null,
         "limits": null
       },
       "paid_pricing": {
         "cheapest_plan": null,
-        "notes": null
+        "notes": "Custom pricing via enterprise quote / contact sales. Sold through a demo run on your own data."
       },
       "key_features": [
-        "Governed enterprise workflows",
-        "Source lineage tracking",
-        "Model choice",
-        "Auditable AI-generated artifacts",
-        "Controlled environment for AI workflows",
-        "Connectors for Gmail and Google Drive"
+        "Governed and auditable AI workflows",
+        "Source-attributed finished artifacts",
+        "Integration with proprietary data (Gmail, Google Drive, structured/unstructured data)",
+        "No-code workflow design for subject-matter experts",
+        "Extensible pipelines for engineers",
+        "Sovereign enterprise agentic-workflow platform"
       ],
-      "output_formats": [
-        "Reports",
-        "Models",
-        "Workflows",
-        "Content"
-      ],
+      "output_formats": [],
       "support": {
-        "channels": [],
-        "notes": null
+        "channels": [
+          "email"
+        ],
+        "notes": "Support email available via support@capitol.ai"
       },
-      "quality_notes": "Pricing page text was unavailable; details are gathered from search snippets and reviews.",
-      "confidence": 0.7,
+      "quality_notes": "Focused on regulated and high-stakes organizations such as financial services, government, and professional services.",
+      "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://capitol.ai"
     },
@@ -586,29 +578,31 @@
       "app_name": "Cobl.ai",
       "vendor": "Cobl",
       "website": "https://www.cobl.ai",
-      "category": "Sales AI Agent & RFP Management",
+      "category": "Sales & RFP AI Agent",
       "free_tier": {
         "available": true,
         "credits": null,
-        "limits": "15 days free trial (or a month according to past recaps)"
+        "limits": "15 days"
       },
       "paid_pricing": {
-        "cheapest_plan": "Pro credits plan",
-        "notes": "Pick the Pro credits plan that fits your deal volume, or talk to us about Enterprise; credit packs available after trial, and Enterprise plans top up automatically."
+        "cheapest_plan": "\u20ac49/mo",
+        "notes": "Billed annually (\u20ac588/year) or \u20ac59/month billed monthly, for 1,500 credits per month. Pro capacities scale up to 40,000 credits per month. Enterprise plans have custom pricing for over 40,000 credits per month."
       },
       "key_features": [
-        "AI sales agent and deal workspaces",
-        "RFP response generation and compliance check",
-        "Excel editing inside the app",
-        "Workspace search and self-sorting Drive",
-        "Integrations with CRM, calls, meetings, and messaging tools",
-        "Works directly inside Claude, ChatGPT, Copilot, and Mistral"
+        "Deal context and tracking",
+        "RFP response generation",
+        "Excel editing inside Cobl",
+        "Workspace search",
+        "Self-filing Drive",
+        "Integrations with ChatGPT, Claude, Copilot, and Mistral",
+        "CRM and sales engagement connectors",
+        "Meeting, call, and message integrations"
       ],
       "output_formats": [
+        "Excel",
         "Proposals",
         "Decks",
         "Emails",
-        "Excel documents",
         "Technical memos"
       ],
       "support": {
@@ -616,47 +610,45 @@
         "notes": null
       },
       "quality_notes": null,
-      "confidence": 0.9,
+      "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://cobl.ai"
     },
     "Google Gemini Docs": {
       "app_name": "Google Gemini Docs",
       "vendor": "Google",
-      "website": "https://workspace.google.com",
-      "category": "AI Writing & Productivity Assistant",
+      "website": "https://workspace.google.com/products/docs/ai/",
+      "category": "AI Writing Assistant & Office Productivity",
       "free_tier": {
         "available": false,
         "credits": null,
-        "limits": "Requires Google AI Ultra or Pro subscription, or eligible Google Workspace plan"
+        "limits": null
       },
       "paid_pricing": {
-        "cheapest_plan": "$19.99/mo (Google AI Pro)",
-        "notes": "Billed via consumer subscriptions (e.g., Google AI Pro at $19.99, Ultra plans) or per-seat business plans (Team plans from $20/seat, Gemini Enterprise from $30)"
+        "cheapest_plan": "Business Standard ($14/user/month on an annual plan) or Google AI Pro/Ultra subscribers",
+        "notes": "Gemini is bundled into paid Google Workspace plans and available for Google AI Pro and Ultra subscribers."
       },
       "key_features": [
-        "Context-aware writing assistance leveraging Drive, Gmail, Chat, and the web",
-        "Help me create experience to generate fully formatted first drafts",
-        "Direct document generation, preview, and editing within Gemini and Google Docs",
+        "Centralized place to generate, write, and refine documents",
+        "Help me create experience to generate fully formatted first drafts synthesizing file data",
+        "Context-aware assistance leveraging data across Drive, Gmail, Chat, and the web",
         "Custom persistent instructions for style, tone, and formatting preferences",
-        "Refine and summarize documents via side panel or bottom bar"
+        "Direct preview and editing within the Gemini app or Docs side panel",
+        "Content summarization and writing improvement"
       ],
       "output_formats": [
         "Google Docs",
-        "Google Sheets",
-        "Google Slides",
-        "PDF",
         "Markdown",
-        "TXT",
-        "Code"
+        "TXT files",
+        "PDF"
       ],
       "support": {
         "channels": [
           "help_center"
         ],
-        "notes": "Supported through Google Workspace and Google Help Centers"
+        "notes": null
       },
-      "quality_notes": "Features integrated natively into Google Workspace (Docs, Sheets, Slides, Drive) and the Gemini app chat interface.",
+      "quality_notes": "Pricing details and features are derived from search snippets as no direct page text was provided.",
       "confidence": 0.85,
       "_extracted_by": "gemini",
       "source_url": "https://one.google.com/about/plans"
@@ -664,27 +656,40 @@
     "AI Doc Maker": {
       "app_name": "AI Doc Maker",
       "vendor": null,
-      "website": "https://www.aidocmaker.com",
-      "category": "AI Document Editing",
+      "website": "https://www.aidocmaker.com/",
+      "category": "Productivity",
       "free_tier": {
         "available": true,
-        "credits": null,
-        "limits": null
+        "credits": "100 Premium credits per month",
+        "limits": "50 requests every 3 hours; 200K input tokens limit; 30K characters per month for voiceovers"
       },
       "paid_pricing": {
-        "cheapest_plan": null,
-        "notes": null
+        "cheapest_plan": "Standard",
+        "notes": "7-day free trial included, billed annually."
       },
       "key_features": [
-        "AI Document Editing"
+        "AI Document Generator",
+        "AI PDF Maker",
+        "Word document generator",
+        "Presentations and spreadsheets creation",
+        "AI Voice Generator",
+        "Chat with AI to edit and draft documents",
+        "AI-Managed Workspace",
+        "File uploads (max 500 pages on paid tier)"
       ],
-      "output_formats": [],
+      "output_formats": [
+        "PDF",
+        "Word",
+        "Spreadsheets",
+        "Presentations",
+        "Audio / Voiceovers"
+      ],
       "support": {
         "channels": [],
         "notes": null
       },
-      "quality_notes": null,
-      "confidence": 0.6,
+      "quality_notes": "Free plan requires attribution for commercial use.",
+      "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://aidocmaker.com"
     },
@@ -692,25 +697,28 @@
       "app_name": "PandaDoc",
       "vendor": "PandaDoc",
       "website": "https://www.pandadoc.com",
-      "category": "Document Automation & Management",
+      "category": "Document Automation & eSignatures",
       "free_tier": {
-        "available": true,
+        "available": false,
         "credits": null,
         "limits": null
       },
       "paid_pricing": {
-        "cheapest_plan": null,
-        "notes": "PandaDoc offers tiered plans including Business and Enterprise options, with options for monthly/yearly billing and custom quotes."
+        "cheapest_plan": "$19 /user/mo (billed annually)",
+        "notes": "Starter plan is $19/user/mo billed annually ($35-$45 monthly), Business plan is $49/user/mo billed annually ($65 monthly), and Enterprise is custom."
       },
       "key_features": [
-        "Document automation",
-        "Electronic signatures",
-        "Quoting and proposals",
-        "Contract management",
-        "API integration"
+        "Unlimited document uploads and e-Signatures",
+        "Rich media drag and drop document editor",
+        "Real-time tracking and notifications",
+        "Quote builder",
+        "Product catalog",
+        "AI assistants via MCP (ChatGPT, Claude)",
+        "Contract management and AI extraction"
       ],
       "output_formats": [
-        "PDF"
+        "PDF",
+        "HTML"
       ],
       "support": {
         "channels": [
@@ -718,13 +726,13 @@
           "chat",
           "help_center"
         ],
-        "notes": null
+        "notes": "24/7 email and chat support"
       },
-      "quality_notes": null,
-      "confidence": 0.6,
+      "quality_notes": "The free plan was recently removed from the official pricing structure, leaving Starter, Business, and Enterprise plans.",
+      "confidence": 0.95,
       "_extracted_by": "gemini",
       "source_url": "https://www.pandadoc.com/pricing/"
     }
   },
-  "updated_at": "2026-12-29T11:28:11.706916+00:00"
+  "updated_at": "2026-12-30T11:04:33.802257+00:00"
 }
